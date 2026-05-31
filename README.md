@@ -62,12 +62,6 @@ numpy
 tensorflow==2.15.0
 ---
 
-## 📸 Screenshot
-
-> Add a screenshot of your app here
-
----
-
 ## 📌 Notes
 
 - Make sure `lstm_model.h5`, `tokenizer.pkl`, and `max_len.pkl` are in the same folder as `app.py`
