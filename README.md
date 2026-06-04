@@ -66,7 +66,6 @@ tensorflow==2.15.0
 
 - Make sure `lstm_model.h5`, `tokenizer.pkl`, and `max_len.pkl` are in the same folder as `app.py`
 - Model was trained using Keras with TensorFlow 2.15.0 backend
-
 ---
 
 ## 👤 Author
